@@ -1,7 +1,7 @@
 # ClassMute (Android)
 
 <p align="center">
-  <img src="assets/ClassMute-logo.gif" width="220" alt="Animated ClassMute app logo">
+  <img src="./ClassMute-logo.gif" width="220" alt="Animated ClassMute app logo">
 </p>
 
 Auto-mutes your phone during classes, un-mutes in breaks and free periods, and tracks attendance per subject.
